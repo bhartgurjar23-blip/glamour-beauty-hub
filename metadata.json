@@ -1,0 +1,6 @@
+{
+  "name": "Glamour Beauty Hub",
+  "description": "Premium luxury salon and bridal makeover studio website inspired by modern Gurgaon aesthetics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
